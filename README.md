@@ -17,7 +17,7 @@ escolhendo o dia, a hora e o número de pessoas.
 
 ## Tecnologias
 
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
 
 ## Estado do projeto
 
